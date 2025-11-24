@@ -1,0 +1,105 @@
+.book-detail-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.book-detail-image {
+  width: 100%;
+  max-width: 250px;
+  border-radius: 6px;
+  margin: 20px 0;
+}
+
+.book-detail-container p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.book-detail-container strong {
+  color: #444;
+}
+
+.back-button {
+  background-color: #3498db;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.back-button:hover {
+  background-color: #217dbb;
+}
+
+.action-buttons {
+  margin-top: 20px;
+}
+
+.action-buttons button {
+  padding: 8px 14px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.buy-button {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.update-button {
+  background-color: #f39c12;
+  color: white;
+}
+
+.delete-button {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.status-text {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.status-text.pending {
+  color: orange;
+}
+
+.status-text.accepted {
+  color: green;
+}
+
+.status-text.declined {
+  color: red;
+}
+
+.status-text.owner {
+  color: gray;
+}
+
+.book-message {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 18px;
+  color: #d9534f;
+}

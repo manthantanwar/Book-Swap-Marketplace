@@ -1,0 +1,73 @@
+.home-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.home-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.home-heading {
+  font-size: 28px;
+  color: #2c3e50;
+}
+
+.sort-dropdown {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  color: #333;
+  cursor: pointer;
+  transition: border-color 0.3s;
+}
+
+.sort-dropdown:focus {
+  border-color: #2c3e50;
+  outline: none;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+}
+
+.book-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #ddd;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 6px;
+  transition: box-shadow 0.2s;
+  cursor: pointer;
+  background-color: #fafafa;
+}
+
+.book-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.book-card img {
+  width: 150px;
+  height: auto;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.book-info {
+  font-size: 16px;
+  color: #333;
+}
+
+.book-info strong {
+  font-size: 18px;
+  color: #000;
+}
